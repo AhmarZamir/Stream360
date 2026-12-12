@@ -1,0 +1,4 @@
+order_id,customer_id,product,quantity,unit_price,city,status,order_date
+6,19,Mouse,-2,1500,Karachi,completed,2026-12-12T19:49:54.229397
+11,3,Mouse,5,1500,,cancelled,2026-12-12T19:49:54.229470
+1,1,Laptop,3,85000,Sukkur,completed,2026-12-12T19:49:54.229289
